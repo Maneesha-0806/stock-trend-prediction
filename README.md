@@ -176,6 +176,13 @@ Predicted Next Day Closing Price: $177.83
 
 ---
 
+## Prediction Graph
+
+![Prediction Graph](visuals/prediction_graph.png)
+![Prediction Graph](visuals/loss_curve.png)
+
+---
+
 ## Evaluation Metric
 
 The project uses RMSE for evaluation.
