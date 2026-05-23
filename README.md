@@ -179,6 +179,9 @@ Predicted Next Day Closing Price: $177.83
 ## Prediction Graph
 
 ![Prediction Graph](visuals/prediction_graph.png)
+
+## Loss Curve
+
 ![Prediction Graph](visuals/loss_curve.png)
 
 ---
